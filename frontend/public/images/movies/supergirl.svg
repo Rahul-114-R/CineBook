@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0029"/>
+      <stop offset="100%" stop-color="#ff0066"/>
+    </linearGradient>
+    <linearGradient id="comet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffcc00"/>
+      <stop offset="40%" stop-color="#ff4488"/>
+      <stop offset="100%" stop-color="#ff0066" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="pinkGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="starGlow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="600" height="900" fill="url(#bg)"/>
+
+  <g filter="url(#starGlow)">
+    <circle cx="80" cy="100" r="2.5" fill="#ffffff" opacity="0.9"/>
+    <circle cx="140" cy="180" r="1.8" fill="#ffffff" opacity="0.7"/>
+    <circle cx="250" cy="80" r="2.2" fill="#ffffff" opacity="0.8"/>
+    <circle cx="420" cy="130" r="2.8" fill="#ffffff" opacity="0.9"/>
+    <circle cx="540" cy="90" r="1.6" fill="#ffffff" opacity="0.7"/>
+    <circle cx="500" cy="260" r="2" fill="#ffffff" opacity="0.8"/>
+    <circle cx="60" cy="280" r="2.2" fill="#ffffff" opacity="0.7"/>
+    <circle cx="560" cy="380" r="1.8" fill="#ffffff" opacity="0.6"/>
+    <circle cx="110" cy="420" r="2.4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="200" cy="520" r="1.6" fill="#ffffff" opacity="0.6"/>
+    <circle cx="500" cy="560" r="2" fill="#ffffff" opacity="0.7"/>
+    <circle cx="350" cy="160" r="1.5" fill="#ffffff" opacity="0.9"/>
+    <circle cx="280" cy="250" r="2.1" fill="#ffffff" opacity="0.8"/>
+  </g>
+
+  <path d="M60,0 L600,430 L600,340 L60,-80 Z" fill="#ff4488" opacity="0.25"/>
+  <polygon points="60,120 L330,395 L250,395" fill="url(#comet)" opacity="0.9" filter="url(#pinkGlow)"/>
+  <circle cx="330" cy="395" r="10" fill="#ffffff" filter="url(#pinkGlow)"/>
+  <circle cx="330" cy="395" r="5" fill="#ffcc00"/>
+
+  <g transform="translate(0,430)">
+    <rect x="0" y="0" width="600" height="22" fill="#070012" opacity="0.95"/>
+    <rect y="18" width="600" height="28" fill="#120026"/>
+    <g fill="#ffd700">
+      <rect x="22" y="8" width="22" height="9" rx="2"/>
+      <rect x="88" y="8" width="22" height="9" rx="2"/>
+      <rect x="154" y="8" width="22" height="9" rx="2"/>
+      <rect x="220" y="8" width="22" height="9" rx="2"/>
+      <rect x="286" y="8" width="22" height="9" rx="2"/>
+      <rect x="352" y="8" width="22" height="9" rx="2"/>
+      <rect x="418" y="8" width="22" height="9" rx="2"/>
+      <rect x="484" y="8" width="22" height="9" rx="2"/>
+      <rect x="550" y="8" width="22" height="9" rx="2"/>
+    </g>
+    <g stroke="#ff0066" stroke-width="3" opacity="0.7">
+      <path d="M0,50 L0,900"/>
+      <path d="M600,50 L600,900"/>
+    </g>
+  </g>
+
+  <text x="300" y="585" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="100" fill="#ffffff" filter="url(#pinkGlow)">SUPERGIRL</text>
+  <text x="300" y="640" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="38" fill="#ffb3d1" style="letter-spacing:5px" filter="url(#pinkGlow)">WOMAN OF TOMORROW</text>
+
+  <rect x="170" y="730" width="260" height="52" rx="6" fill="#120026" fill-opacity="0.8" stroke="#ff4488" stroke-width="2.5"/>
+  <text x="300" y="765" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="30" fill="#ffffff" style="letter-spacing:3px" filter="url(#pinkGlow)">NOW SHOWING</text>
+
+  <g fill="#ffd700">
+    <polygon points="245,816 252,832 269,832 255,842 260,859 245,849 230,859 235,842 221,832 238,832"/>
+    <polygon points="300,816 307,832 324,832 310,842 315,859 300,849 285,859 290,842 276,832 293,832"/>
+    <polygon points="355,816 362,832 379,832 365,842 370,859 355,849 340,859 345,842 331,832 348,832"/>
+  </g>
+  <text x="405" y="843" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="16" fill="#ffffff" opacity="0.8">4.4/5</text>
+
+  <polygon points="300,690 307,706 324,706 310,716 315,730 300,722 285,730 290,716 276,706 293,706" fill="#ff4488" filter="url(#pinkGlow)"/>
+
+  <rect x="20" y="20" width="560" height="860" rx="8" fill="none" stroke="#ff4488" stroke-width="3" opacity="0.5"/>
+  <rect x="28" y="28" width="544" height="844" rx="5" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+</svg>

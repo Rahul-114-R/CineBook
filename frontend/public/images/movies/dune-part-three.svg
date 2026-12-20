@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1400"/>
+      <stop offset="100%" stop-color="#cc9900"/>
+    </linearGradient>
+    <radialGradient id="eyeBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe082"/>
+      <stop offset="50%" stop-color="#996600"/>
+      <stop offset="100%" stop-color="#332200"/>
+    </radialGradient>
+    <filter id="goldGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="eyeGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="600" height="900" fill="url(#bg)"/>
+
+  <g stroke="#e6b800" stroke-width="4" fill="none" opacity="0.5" filter="url(#goldGlow)">
+    <path d="M-50,820 Q100,700 300,820 T650,820"/>
+    <path d="M-50,870 Q100,760 300,870 T650,870"/>
+    <path d="M-50,600 Q100,470 300,600 T650,600" opacity="0.35"/>
+  </g>
+
+  <g stroke="#ffd966" stroke-width="3" fill="none" opacity="0.4">
+    <path d="M-50,120 Q100,80 300,120 T650,120"/>
+    <path d="M-50,160 Q100,120 300,160 T650,160"/>
+  </g>
+
+  <ellipse cx="300" cy="470" rx="130" ry="78" fill="url(#eyeBg)" stroke="#ffcc33" stroke-width="4" filter="url(#eyeGlow)"/>
+  <line x1="170" y1="470" x2="430" y2="470" stroke="#332200" stroke-width="3" opacity="0.8"/>
+  <line x1="300" y1="392" x2="300" y2="548" stroke="#332200" stroke-width="3" opacity="0.8"/>
+  <circle cx="300" cy="470" r="34" fill="#1a1400"/>
+  <circle cx="300" cy="470" r="14" fill="#ffe082" filter="url(#eyeGlow)"/>
+  <circle cx="304" cy="466" r="5" fill="#fffbe6"/>
+
+  <path d="M200,445 Q240,425 300,445 Q360,425 400,445" fill="none" stroke="#ffd966" stroke-width="2" opacity="0.5"/>
+  <path d="M210,455 Q250,440 300,455 Q350,440 390,455" fill="none" stroke="#ffd966" stroke-width="2" opacity="0.4"/>
+
+  <circle cx="140" cy="560" r="3" fill="#ffe082" opacity="0.7"/>
+  <circle cx="480" cy="530" r="2.5" fill="#ffe082" opacity="0.6"/>
+  <circle cx="520" cy="600" r="3" fill="#ffe082" opacity="0.7"/>
+
+  <g transform="translate(0,430)">
+    <rect x="0" y="0" width="600" height="22" fill="#100c00" opacity="0.95"/>
+    <rect y="18" width="600" height="28" fill="#1f1800"/>
+    <g fill="#ffd700">
+      <rect x="22" y="8" width="22" height="9" rx="2"/>
+      <rect x="88" y="8" width="22" height="9" rx="2"/>
+      <rect x="154" y="8" width="22" height="9" rx="2"/>
+      <rect x="220" y="8" width="22" height="9" rx="2"/>
+      <rect x="286" y="8" width="22" height="9" rx="2"/>
+      <rect x="352" y="8" width="22" height="9" rx="2"/>
+      <rect x="418" y="8" width="22" height="9" rx="2"/>
+      <rect x="484" y="8" width="22" height="9" rx="2"/>
+      <rect x="550" y="8" width="22" height="9" rx="2"/>
+    </g>
+    <g stroke="#cc9900" stroke-width="3" opacity="0.7">
+      <path d="M0,50 L0,900"/>
+      <path d="M600,50 L600,900"/>
+    </g>
+  </g>
+
+  <text x="300" y="270" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="115" fill="#ffffff" filter="url(#goldGlow)">DUNE</text>
+  <text x="300" y="600" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="46" fill="#ffd966" style="letter-spacing:10px" filter="url(#goldGlow)">PART THREE</text>
+
+  <rect x="170" y="750" width="260" height="52" rx="6" fill="#1f1800" fill-opacity="0.85" stroke="#ffd966" stroke-width="2.5"/>
+  <text x="300" y="785" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="28" fill="#ffffff" style="letter-spacing:3px" filter="url(#goldGlow)">COMING SOON</text>
+
+  <g fill="#ffd700">
+    <polygon points="245,830 252,846 269,846 255,856 260,873 245,863 230,873 235,856 221,846 238,846"/>
+    <polygon points="300,830 307,846 324,846 310,856 315,873 300,863 285,873 290,856 276,846 293,846"/>
+    <polygon points="355,830 362,846 379,846 365,856 370,873 355,863 340,873 345,856 331,846 348,846"/>
+  </g>
+  <text x="408" y="857" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="16" fill="#ffffff" opacity="0.8">PG-13</text>
+
+  <rect x="20" y="20" width="560" height="860" rx="8" fill="none" stroke="#ffd966" stroke-width="3" opacity="0.5"/>
+  <rect x="28" y="28" width="544" height="844" rx="5" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+</svg>

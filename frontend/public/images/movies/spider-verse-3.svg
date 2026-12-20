@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0029"/>
+      <stop offset="50%" stop-color="#ff0066"/>
+      <stop offset="100%" stop-color="#00ffff"/>
+    </linearGradient>
+    <filter id="pinkGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="cyanGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="600" height="900" fill="url(#bg)"/>
+
+  <g stroke="#ffffff" stroke-width="2" opacity="0.35" fill="none">
+    <line x1="150" y1="0" x2="450" y2="900"/>
+    <line x1="300" y1="0" x2="300" y2="900"/>
+    <line x1="450" y1="0" x2="150" y2="900"/>
+    <line x1="0" y1="300" x2="600" y2="300"/>
+    <line x1="0" y1="450" x2="600" y2="450"/>
+    <line x1="0" y1="600" x2="600" y2="600"/>
+    <line x1="60" y1="0" x2="540" y2="900"/>
+    <line x1="540" y1="0" x2="60" y2="900"/>
+  </g>
+
+  <g opacity="0.16">
+    <rect x="0" y="0" width="600" height="100" fill="#00ffff"/>
+    <rect x="0" y="120" width="600" height="70" fill="#00ffff"/>
+    <rect x="0" y="230" width="600" height="130" fill="#00ffff"/>
+    <rect x="0" y="400" width="600" height="60" fill="#00ffff"/>
+    <rect x="0" y="520" width="600" height="110" fill="#00ffff"/>
+    <rect x="0" y="660" width="600" height="80" fill="#00ffff"/>
+  </g>
+
+  <g transform="translate(300,400)">
+    <path d="M0,-150 Q70,-120 90,-40 L90,40 Q70,120 0,150 Q-70,120 -90,40 L-90,-40 Q-70,-120 0,-150 Z" transform="translate(-40,-30) rotate(-8)" fill="#ff0066" opacity="0"/>
+  </g>
+
+  <circle cx="300" cy="400" r="105" fill="none" stroke="#ff4488" stroke-width="6" filter="url(#pinkGlow)"/>
+  <circle cx="300" cy="400" r="88" fill="none" stroke="#66ffff" stroke-width="4" filter="url(#cyanGlow)"/>
+  <circle cx="300" cy="400" r="70" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.8"/>
+  <path d="M230,400 a70,70 0 0 1 70,-70" fill="none" stroke="#ff0066" stroke-width="3" opacity="0.6"/>
+
+  <g fill="#ff4488" opacity="0.85">
+    <polygon points="160,300 182,302 190,320 172,318 170,338 158,328 146,338 144,318 126,320 134,302"/>
+    <polygon points="455,210 466,212 471,222 461,220 460,234 454,228 448,234 447,220 437,222 442,212"/>
+    <polygon points="120,620 132,622 137,633 127,631 126,645 120,639 114,645 113,631 103,633 108,622"/>
+    <polygon points="480,650 488,651 492,660 484,658 483,670 478,665 473,670 472,658 464,660 468,651"/>
+  </g>
+
+  <g transform="translate(0,430)">
+    <rect x="0" y="0" width="600" height="22" fill="#070012" opacity="0.95"/>
+    <rect y="18" width="600" height="28" fill="#14002a"/>
+    <g fill="#ffd700">
+      <rect x="22" y="8" width="22" height="9" rx="2"/>
+      <rect x="88" y="8" width="22" height="9" rx="2"/>
+      <rect x="154" y="8" width="22" height="9" rx="2"/>
+      <rect x="220" y="8" width="22" height="9" rx="2"/>
+      <rect x="286" y="8" width="22" height="9" rx="2"/>
+      <rect x="352" y="8" width="22" height="9" rx="2"/>
+      <rect x="418" y="8" width="22" height="9" rx="2"/>
+      <rect x="484" y="8" width="22" height="9" rx="2"/>
+      <rect x="550" y="8" width="22" height="9" rx="2"/>
+    </g>
+    <g stroke="#ff0066" stroke-width="3" opacity="0.7">
+      <path d="M0,50 L0,900"/>
+      <path d="M600,50 L600,900"/>
+    </g>
+  </g>
+
+  <text x="300" y="210" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="63" fill="#ffffff" style="letter-spacing:2px" filter="url(#pinkGlow)">SPIDER-MAN</text>
+  <text x="300" y="580" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="34" fill="#66ffff" style="letter-spacing:8px" filter="url(#cyanGlow)">BEYOND THE</text>
+  <text x="300" y="620" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="52" fill="#ffffff" style="letter-spacing:10px" filter="url(#cyanGlow)">SPIDER-VERSE</text>
+
+  <rect x="170" y="745" width="260" height="52" rx="6" fill="#14002a" fill-opacity="0.85" stroke="#ff4488" stroke-width="2.5"/>
+  <text x="300" y="780" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="28" fill="#ffffff" style="letter-spacing:3px" filter="url(#pinkGlow)">COMING SOON</text>
+
+  <g fill="#ffd700">
+    <polygon points="245,820 252,836 269,836 255,846 260,863 245,853 230,863 235,846 221,836 238,836"/>
+    <polygon points="300,820 307,836 324,836 310,846 315,863 300,853 285,863 290,846 276,836 293,836"/>
+    <polygon points="355,820 362,836 379,836 365,846 370,863 355,853 340,863 345,846 331,836 348,836"/>
+  </g>
+  <text x="405" y="847" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="16" fill="#ffffff" opacity="0.8">PG-13</text>
+
+  <rect x="20" y="20" width="560" height="860" rx="8" fill="none" stroke="#ff4488" stroke-width="3" opacity="0.5"/>
+  <rect x="28" y="28" width="544" height="844" rx="5" fill="none" stroke="#66ffff" stroke-width="1" opacity="0.35"/>
+</svg>

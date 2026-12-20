@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#00ff66"/>
+    </linearGradient>
+    <radialGradient id="sparkleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#80ffb0" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00ff66" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="greenGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="600" height="900" fill="url(#bg)"/>
+
+  <g fill="url(#sparkleGlow)">
+    <circle cx="80" cy="150" r="40"/>
+    <circle cx="520" cy="200" r="48"/>
+    <circle cx="480" cy="420" r="36"/>
+    <circle cx="120" cy="520" r="42"/>
+    <circle cx="300" cy="110" r="30"/>
+    <circle cx="560" cy="600" r="34"/>
+    <circle cx="40" cy="400" r="30"/>
+  </g>
+
+  <g fill="#ccffdd">
+    <polygon points="80,140 85,154 100,154 88,162 93,176 80,168 67,176 72,162 60,154 75,154"/>
+    <polygon points="520,190 525,202 538,202 527,209 531,222 520,215 509,222 513,209 502,202 515,202"/>
+    <polygon points="480,410 485,424 500,424 488,432 493,447 480,439 467,447 472,432 460,424 475,424"/>
+    <polygon points="120,510 125,522 138,522 127,529 131,542 120,535 109,542 113,529 102,522 115,522"/>
+    <polygon points="300,100 304,110 315,110 306,116 310,127 300,121 290,127 294,116 285,110 296,110"/>
+    <polygon points="560,590 565,603 578,603 567,611 571,624 560,617 549,624 553,611 542,603 555,603"/>
+  </g>
+
+  <g fill="#0a0a0a">
+    <circle cx="140" cy="300" r="52" opacity="0.85"/>
+    <circle cx="140" cy="300" r="34" fill="#00ff66" opacity="0.15"/>
+    <circle cx="460" cy="640" r="52" opacity="0.85"/>
+    <circle cx="460" cy="640" r="34" fill="#00ff66" opacity="0.15"/>
+    <polygon points="210,250 230,262 250,250 245,268 258,278 240,278 234,292 225,276 206,278 220,268" fill="#00ff66" opacity="0.0"/>
+  </g>
+
+  <polygon points="140,240 152,260 140,300 128,260" fill="#00ff66" opacity="0.3" transform="rotate(-8,140,300)"/>
+  <polygon points="460,580 472,600 460,640 448,600" fill="#00ff66" opacity="0.3" transform="rotate(-8,460,640)"/>
+
+  <g transform="translate(0,430)">
+    <rect x="0" y="0" width="600" height="22" fill="#000000" opacity="0.95"/>
+    <rect y="18" width="600" height="28" fill="#0f0f0f"/>
+    <g fill="#ffd700">
+      <rect x="22" y="8" width="22" height="9" rx="2"/>
+      <rect x="88" y="8" width="22" height="9" rx="2"/>
+      <rect x="154" y="8" width="22" height="9" rx="2"/>
+      <rect x="220" y="8" width="22" height="9" rx="2"/>
+      <rect x="286" y="8" width="22" height="9" rx="2"/>
+      <rect x="352" y="8" width="22" height="9" rx="2"/>
+      <rect x="418" y="8" width="22" height="9" rx="2"/>
+      <rect x="484" y="8" width="22" height="9" rx="2"/>
+      <rect x="550" y="8" width="22" height="9" rx="2"/>
+    </g>
+    <g stroke="#00ff66" stroke-width="3" opacity="0.7">
+      <path d="M0,50 L0,900"/>
+      <path d="M600,50 L600,900"/>
+    </g>
+  </g>
+
+  <path d="M120,120 L145,170 L180,175 L156,210 L165,250 L130,232 L100,252 L105,212 L76,178 L112,172 Z" fill="#00ff66" filter="url(#greenGlow)" opacity="0.9"/>
+  <path d="M455,505 L475,545 L505,548 L485,578 L492,610 L462,596 L440,612 L443,580 L420,552 L450,548 Z" fill="#00ff66" filter="url(#greenGlow)" opacity="0.9"/>
+
+  <text x="300" y="330" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="118" fill="#ffffff" filter="url(#greenGlow)">WICKED</text>
+  <text x="300" y="700" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="62" fill="#00ff66" style="letter-spacing:8px" filter="url(#greenGlow)">FOR GOOD</text>
+
+  <rect x="170" y="745" width="260" height="52" rx="6" fill="#000000" fill-opacity="0.8" stroke="#00ff66" stroke-width="2.5"/>
+  <text x="300" y="780" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="30" fill="#ffffff" style="letter-spacing:3px" filter="url(#greenGlow)">NOW SHOWING</text>
+
+  <g fill="#ffd700">
+    <polygon points="245,820 252,836 269,836 255,846 260,863 245,853 230,863 235,846 221,836 238,836"/>
+    <polygon points="300,820 307,836 324,836 310,846 315,863 300,853 285,863 290,846 276,836 293,836"/>
+    <polygon points="355,820 362,836 379,836 365,846 370,863 355,853 340,863 345,846 331,836 348,836"/>
+  </g>
+  <text x="408" y="847" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="16" fill="#ffffff" opacity="0.8">4.5/5</text>
+
+  <g fill="#aaffcc">
+    <polygon points="200,400 203,409 212,409 205,414 208,423 200,418 192,423 195,414 188,409 197,409"/>
+    <polygon points="400,360 403,369 412,369 405,374 408,383 400,378 392,383 395,374 388,369 397,369"/>
+    <polygon points="350,200 353,209 362,209 355,214 358,223 350,218 342,223 345,214 338,209 347,209"/>
+  </g>
+
+  <rect x="20" y="20" width="560" height="860" rx="8" fill="none" stroke="#00ff66" stroke-width="3" opacity="0.5"/>
+  <rect x="28" y="28" width="544" height="844" rx="5" fill="none" stroke="#80ffb0" stroke-width="1" opacity="0.3"/>
+</svg>

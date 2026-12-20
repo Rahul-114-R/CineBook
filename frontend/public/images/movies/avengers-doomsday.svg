@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a0000"/>
+      <stop offset="100%" stop-color="#cc0033"/>
+    </linearGradient>
+    <radialGradient id="emblemFill" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ff3344"/>
+      <stop offset="70%" stop-color="#880011"/>
+      <stop offset="100%" stop-color="#330005"/>
+    </radialGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe066"/>
+      <stop offset="100%" stop-color="#ff8800"/>
+    </linearGradient>
+    <filter id="redGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="boltGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="600" height="900" fill="url(#bg)"/>
+
+  <polygon points="300,40 320,120 300,200 280,120" fill="#000000" opacity="0.5"/>
+  <polygon points="300,60 313,120 300,180 287,120" fill="#cc0033" opacity="0.4"/>
+
+  <polygon points="0,170 60,80 120,190 0,210" fill="#000000" opacity="0.35"/>
+  <polygon points="600,150 540,70 480,170 600,190" fill="#000000" opacity="0.35"/>
+
+  <g filter="url(#boltGlow)">
+    <polygon points="330,90 280,210 330,205 285,320 390,190 335,185 380,90" fill="url(#bolt)"/>
+    <polygon points="210,300 175,375 210,372 185,450 260,370 225,367 250,300" fill="url(#bolt)" opacity="0.8" transform="translate(60,-30)"/>
+  </g>
+
+  <circle cx="300" cy="420" r="185" fill="url(#emblemFill)" stroke="#ff2233" stroke-width="5" filter="url(#redGlow)"/>
+  <circle cx="300" cy="420" r="158" fill="none" stroke="#cc0033" stroke-width="3" opacity="0.7"/>
+  <circle cx="300" cy="420" r="170" fill="none" stroke="#660008" stroke-width="8"/>
+
+  <polygon points="300,300 380,420 300,540 220,420" fill="#cc0033" opacity="0.85"/>
+  <polygon points="300,320 360,420 300,520 240,420" fill="#ff4455" opacity="0.9"/>
+  <polygon points="300,420 300,420 300,420 300,420" fill="#000000"/>
+
+  <path d="M300,345 L330,408 L380,408 L340,438 L352,488 L300,460 L248,488 L260,438 L220,408 L270,408 Z" fill="#ffffff" opacity="0.95"/>
+
+  <g>
+    <polygon points="300,340 302,390 318,385 300,440 282,385 298,390" fill="#ffd700"/>
+  </g>
+
+  <g transform="translate(0,430)">
+    <rect x="0" y="0" width="600" height="22" fill="#000000" opacity="0.95"/>
+    <rect y="18" width="600" height="28" fill="#1a0000"/>
+    <g fill="#ffd700">
+      <rect x="22" y="8" width="22" height="9" rx="2"/>
+      <rect x="88" y="8" width="22" height="9" rx="2"/>
+      <rect x="154" y="8" width="22" height="9" rx="2"/>
+      <rect x="220" y="8" width="22" height="9" rx="2"/>
+      <rect x="286" y="8" width="22" height="9" rx="2"/>
+      <rect x="352" y="8" width="22" height="9" rx="2"/>
+      <rect x="418" y="8" width="22" height="9" rx="2"/>
+      <rect x="484" y="8" width="22" height="9" rx="2"/>
+      <rect x="550" y="8" width="22" height="9" rx="2"/>
+    </g>
+    <g stroke="#cc0033" stroke-width="3" opacity="0.7">
+      <path d="M0,50 L0,900"/>
+      <path d="M600,50 L600,900"/>
+    </g>
+  </g>
+
+  <text x="300" y="320" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="92" fill="#ffffff" filter="url(#redGlow)">AVENGERS</text>
+  <text x="300" y="640" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="70" fill="#cc0033" style="letter-spacing:8px" filter="url(#redGlow)">DOOMS</text>
+  <text x="300" y="700" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="70" fill="#ffffff" style="letter-spacing:8px">DAY</text>
+
+  <rect x="170" y="740" width="260" height="52" rx="6" fill="#330005" fill-opacity="0.75" stroke="#ff2233" stroke-width="2.5"/>
+  <text x="300" y="775" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="30" fill="#ffffff" style="letter-spacing:3px" filter="url(#redGlow)">NOW SHOWING</text>
+
+  <g fill="#ffd700">
+    <polygon points="245,820 252,836 269,836 255,846 260,863 245,853 230,863 235,846 221,836 238,836"/>
+    <polygon points="300,820 307,836 324,836 310,846 315,863 300,853 285,863 290,846 276,836 293,836"/>
+    <polygon points="355,820 362,836 379,836 365,846 370,863 355,853 340,863 345,846 331,836 348,836"/>
+  </g>
+  <text x="410" y="847" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="16" fill="#ffffff" opacity="0.75">4.8/5</text>
+
+  <rect x="20" y="20" width="560" height="860" rx="8" fill="none" stroke="#ff2233" stroke-width="3" opacity="0.6"/>
+  <rect x="28" y="28" width="544" height="844" rx="5" fill="none" stroke="#ff8899" stroke-width="1" opacity="0.3"/>
+</svg>

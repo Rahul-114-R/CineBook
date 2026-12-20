@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a1a3f"/>
+      <stop offset="100%" stop-color="#00d4ff"/>
+    </linearGradient>
+    <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="40%" stop-color="#00d4ff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#66e8ff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blueGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="600" height="900" fill="url(#bg)"/>
+
+  <circle cx="430" cy="180" r="90" fill="url(#moonGlow)"/>
+  <circle cx="430" cy="180" r="45" fill="#dffcff"/>
+  <circle cx="415" cy="168" r="12" fill="#a8e9f2" opacity="0.5"/>
+  <circle cx="447" cy="192" r="8" fill="#a8e9f2" opacity="0.4"/>
+  <circle cx="438" cy="160" r="5" fill="#a8e9f2" opacity="0.5"/>
+
+  <g fill="#0a1a3f">
+    <polygon points="0,520 70,380 140,470 210,340 280,500 0,560"/>
+    <polygon points="120,560 200,420 280,510 350,390 430,540 420,560"/>
+    <polygon points="330,560 410,440 500,510 560,460 600,500 600,560"/>
+  </g>
+
+  <g filter="url(#blueGlow)">
+    <circle cx="130" cy="470" r="9" fill="url(#orbGlow)"/>
+    <circle cx="205" cy="430" r="7" fill="url(#orbGlow)"/>
+    <circle cx="290" cy="520" r="11" fill="url(#orbGlow)"/>
+    <circle cx="380" cy="460" r="8" fill="url(#orbGlow)"/>
+    <circle cx="470" cy="505" r="10" fill="url(#orbGlow)"/>
+    <circle cx="540" cy="470" r="6" fill="url(#orbGlow)"/>
+  </g>
+
+  <g fill="#0a1a3f" opacity="0.9">
+    <polygon points="0,700 90,580 170,660 250,560 340,680 430,580 520,670 600,600 600,900 0,900"/>
+  </g>
+
+  <g stroke="#7ff2ff" fill="none" stroke-width="2" opacity="0.5">
+    <path d="M0,640 Q150,600 300,640 T600,640"/>
+    <path d="M0,660 Q150,620 300,660 T600,660"/>
+  </g>
+
+  <g transform="translate(0,430)">
+    <rect x="0" y="0" width="600" height="22" fill="#02060f" opacity="0.9"/>
+    <rect y="18" width="600" height="28" fill="#0a1a3f"/>
+    <g fill="#ffd700">
+      <rect x="22" y="8" width="22" height="9" rx="2"/>
+      <rect x="88" y="8" width="22" height="9" rx="2"/>
+      <rect x="154" y="8" width="22" height="9" rx="2"/>
+      <rect x="220" y="8" width="22" height="9" rx="2"/>
+      <rect x="286" y="8" width="22" height="9" rx="2"/>
+      <rect x="352" y="8" width="22" height="9" rx="2"/>
+      <rect x="418" y="8" width="22" height="9" rx="2"/>
+      <rect x="484" y="8" width="22" height="9" rx="2"/>
+      <rect x="550" y="8" width="22" height="9" rx="2"/>
+    </g>
+    <g stroke="#00d4ff" stroke-width="3" opacity="0.7">
+      <path d="M0,50 L0,900"/>
+      <path d="M600,50 L600,900"/>
+    </g>
+  </g>
+
+  <text x="300" y="330" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="110" fill="#ffffff" filter="url(#softGlow)">AVATAR</text>
+  <text x="300" y="400" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="52" fill="#00d4ff" style="letter-spacing:6px" filter="url(#blueGlow)">AND FIRE</text>
+  <text x="300" y="742" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="42" fill="#00d4ff" style="letter-spacing:4px">ASH</text>
+
+  <g>
+    <path d="M205,790 q0,-18 18,-18 q0,12 -6,12 q4,0 4,6 z M205,790 l-14,-14 q-6,6 0,14 z" fill="#00d4ff" transform="translate(0,0)"/>
+  </g>
+
+  <rect x="170" y="770" width="260" height="52" rx="6" fill="none" stroke="#00d4ff" stroke-width="2.5" opacity="0.95"/>
+  <text x="300" y="805" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="30" fill="#ffffff" style="letter-spacing:3px" filter="url(#blueGlow)">NOW SHOWING</text>
+
+  <g fill="#ffd700">
+    <polygon points="245,845 252,861 269,861 255,871 260,888 245,878 230,888 235,871 221,861 238,861"/>
+    <polygon points="300,845 307,861 324,861 310,871 315,888 300,878 285,888 290,871 276,861 293,861"/>
+    <polygon points="355,845 362,861 379,861 365,871 370,888 355,878 340,888 345,871 331,861 348,861"/>
+  </g>
+  <text x="410" y="872" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="16" fill="#ffffff" opacity="0.75">4.6/5</text>
+
+  <g opacity="0.35">
+    <circle cx="70" cy="140" r="1.5" fill="#9be8ff"/>
+    <circle cx="140" cy="90" r="1.2" fill="#9be8ff"/>
+    <circle cx="250" cy="120" r="1.6" fill="#9be8ff"/>
+    <circle cx="520" cy="100" r="1.3" fill="#9be8ff"/>
+    <circle cx="560" cy="200" r="1.5" fill="#9be8ff"/>
+    <circle cx="90" cy="260" r="1.2" fill="#9be8ff"/>
+    <circle cx="540" cy="300" r="1.4" fill="#9be8ff"/>
+  </g>
+
+  <rect x="20" y="20" width="560" height="860" rx="8" fill="none" stroke="#00d4ff" stroke-width="3" opacity="0.55"/>
+  <rect x="28" y="28" width="544" height="844" rx="5" fill="none" stroke="#7ff2ff" stroke-width="1" opacity="0.35"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg width="600" height="900" viewBox="0 0 600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="900" fill="#101a33"/>
+  <rect x="30" y="30" width="540" height="840" rx="24" fill="#0a1020" stroke="#223457" stroke-width="4"/>
+  <circle cx="300" cy="380" r="130" fill="#182648"/>
+  <path d="M300 280l36 84 92 8-70 60 22 90-80-48-80 48 22-90-70-60 92-8 36-84z" fill="#e6c15c"/>
+  <text x="300" y="590" text-anchor="middle" fill="#c9d4e6" font-family="Georgia, serif" font-size="26" font-weight="bold">POSTER</text>
+  <text x="300" y="625" text-anchor="middle" fill="#ffffff" opacity="0.4" font-family="Arial, sans-serif" font-size="18">Coming soon to a screen near you</text>
+</svg>

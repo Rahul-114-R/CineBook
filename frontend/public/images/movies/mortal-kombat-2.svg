@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#880000"/>
+    </linearGradient>
+    <radialGradient id="dragonFill" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#cc2222"/>
+      <stop offset="80%" stop-color="#440000"/>
+      <stop offset="100%" stop-color="#110000"/>
+    </radialGradient>
+    <filter id="bloodGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="eyeGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="600" height="900" fill="url(#bg)"/>
+
+  <circle cx="300" cy="300" r="240" fill="none" stroke="#ff2233" stroke-width="2" opacity="0.2"/>
+  <circle cx="300" cy="300" r="200" fill="none" stroke="#cc0022" stroke-width="1.5" opacity="0.3"/>
+  <circle cx="300" cy="300" r="160" fill="none" stroke="#ff2233" stroke-width="1" opacity="0.2"/>
+
+  <g fill="url(#dragonFill)" stroke="#ff3344" stroke-width="3" filter="url(#bloodGlow)">
+    <path d="M250,180 L340,180 L360,150 L300,130 L240,150 Z"/>
+    <path d="M250,190 L170,240 L110,230 L150,270 L110,310 L180,300 L250,380"/>
+    <path d="M250,190 L430,240 L490,230 L450,270 L490,310 L420,300 L350,380"/>
+    <path d="M220,420 L300,480 L380,420 L320,480 L300,560 L280,480 Z"/>
+  </g>
+
+  <path d="M250,240 L300,180 L350,240 L300,200 Z" fill="#000000"/>
+  <circle cx="272" cy="235" r="12" fill="#ffcc00" filter="url(#eyeGlow)"/>
+  <circle cx="328" cy="235" r="12" fill="#ffcc00" filter="url(#eyeGlow)"/>
+  <circle cx="272" cy="235" r="5" fill="#ffffcc"/>
+  <circle cx="328" cy="235" r="5" fill="#ffffcc"/>
+
+  <g fill="#ff3344" opacity="0.5">
+    <polygon points="300,120 292,102 304,108 296,90 306,100 300,80 310,100 301,88 308,108 300,100"/>
+  </g>
+
+  <g transform="translate(0,430)">
+    <rect x="0" y="0" width="600" height="22" fill="#000000" opacity="0.98"/>
+    <rect y="18" width="600" height="28" fill="#1c0000"/>
+    <g fill="#ffd700">
+      <rect x="22" y="8" width="22" height="9" rx="2"/>
+      <rect x="88" y="8" width="22" height="9" rx="2"/>
+      <rect x="154" y="8" width="22" height="9" rx="2"/>
+      <rect x="220" y="8" width="22" height="9" rx="2"/>
+      <rect x="286" y="8" width="22" height="9" rx="2"/>
+      <rect x="352" y="8" width="22" height="9" rx="2"/>
+      <rect x="418" y="8" width="22" height="9" rx="2"/>
+      <rect x="484" y="8" width="22" height="9" rx="2"/>
+      <rect x="550" y="8" width="22" height="9" rx="2"/>
+    </g>
+    <g stroke="#880000" stroke-width="3" opacity="0.7">
+      <path d="M0,50 L0,900"/>
+      <path d="M600,50 L600,900"/>
+    </g>
+  </g>
+
+  <text x="300" y="600" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="118" fill="#ff2233" style="letter-spacing:4px" filter="url(#bloodGlow)">MORTAL</text>
+  <text x="300" y="665" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="78" fill="#ffffff" style="letter-spacing:8px">KOMBAT</text>
+  <text x="300" y="725" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="60" fill="#ff2233" style="letter-spacing:14px" filter="url(#bloodGlow)">2</text>
+
+  <rect x="170" y="758" width="260" height="52" rx="6" fill="#1c0000" fill-opacity="0.8" stroke="#ff3344" stroke-width="2.5"/>
+  <text x="300" y="793" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="30" fill="#ffffff" style="letter-spacing:3px" filter="url(#bloodGlow)">NOW SHOWING</text>
+
+  <g fill="#ffd700">
+    <polygon points="245,838 252,854 269,854 255,864 260,881 245,871 230,881 235,864 221,854 238,854"/>
+    <polygon points="300,838 307,854 324,854 310,864 315,881 300,871 285,881 290,864 276,854 293,854"/>
+    <polygon points="355,838 362,854 379,854 365,864 370,881 355,871 340,881 345,864 331,854 348,854"/>
+  </g>
+  <text x="405" y="865" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="16" fill="#ffffff" opacity="0.8">R 18+</text>
+
+  <rect x="20" y="20" width="560" height="860" rx="8" fill="none" stroke="#ff3344" stroke-width="3" opacity="0.6"/>
+  <rect x="28" y="28" width="544" height="844" rx="5" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.25"/>
+</svg>

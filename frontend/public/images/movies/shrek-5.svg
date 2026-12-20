@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#002200"/>
+      <stop offset="100%" stop-color="#44cc00"/>
+    </linearGradient>
+    <radialGradient id="bubbleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#aaff88" stop-opacity="0.8"/>
+      <stop offset="60%" stop-color="#44cc00" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#44cc00" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="greenGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="600" height="900" fill="url(#bg)"/>
+
+  <g fill="url(#bubbleGlow)">
+    <circle cx="105" cy="180" r="48"/>
+    <circle cx="150" cy="160" r="60"/>
+    <circle cx="470" cy="300" r="55"/>
+    <circle cx="520" cy="270" r="44"/>
+    <circle cx="80" cy="520" r="50"/>
+    <circle cx="130" cy="600" r="40"/>
+    <circle cx="520" cy="600" r="58"/>
+    <circle cx="230" cy="120" r="36"/>
+  </g>
+
+  <g fill="none" stroke="#ccffaa" stroke-width="2" opacity="0.6">
+    <circle cx="105" cy="180" r="48"/>
+    <circle cx="150" cy="160" r="60"/>
+    <circle cx="470" cy="300" r="55"/>
+    <circle cx="520" cy="270" r="44"/>
+    <circle cx="80" cy="520" r="50"/>
+    <circle cx="130" cy="600" r="40"/>
+    <circle cx="520" cy="600" r="58"/>
+    <circle cx="230" cy="120" r="36"/>
+  </g>
+
+  <g fill="#071a00" opacity="0.6">
+    <circle cx="90" cy="300" r="34"/>
+    <circle cx="540" cy="150" r="28"/>
+    <circle cx="70" cy="700" r="30"/>
+    <circle cx="560" cy="700" r="26"/>
+    <circle cx="300" cy="80" r="20"/>
+  </g>
+
+  <g transform="translate(300,440)">
+    <path d="M0,-120 C-52,-90 -90,-100 -110,-160 L-150,-170 L-128,-138 L-150,-120 L-150,-80 L-60,-30 L-90,10 L-66,0 L-30,30 L0,4 Z" fill="#0a3d00" stroke="#88dd44" stroke-width="3"/>
+    <path d="M0,-120 C52,-90 90,-100 110,-160 L150,-170 L128,-138 L150,-120 L150,-80 L60,-30 L90,10 L66,0 L30,30 L0,4 Z" fill="#0a3d00" stroke="#88dd44" stroke-width="3"/>
+    <circle cx="0" cy="-70" r="46" fill="#0a3d00" stroke="#88dd44" stroke-width="3"/>
+    <path d="M-30,-80 Q0,-95 30,-80 Q20,-100 0,-105 Q-20,-100 -30,-80 Z" fill="#0d4d00" stroke="#88dd44" stroke-width="2"/>
+    <circle cx="-16" cy="-78" r="7" fill="#44cc00"/>
+    <circle cx="16" cy="-78" r="7" fill="#44cc00"/>
+  </g>
+
+  <g transform="translate(0,430)">
+    <rect x="0" y="0" width="600" height="22" fill="#001500" opacity="0.95"/>
+    <rect y="18" width="600" height="28" fill="#002a00"/>
+    <g fill="#ffd700">
+      <rect x="22" y="8" width="22" height="9" rx="2"/>
+      <rect x="88" y="8" width="22" height="9" rx="2"/>
+      <rect x="154" y="8" width="22" height="9" rx="2"/>
+      <rect x="220" y="8" width="22" height="9" rx="2"/>
+      <rect x="286" y="8" width="22" height="9" rx="2"/>
+      <rect x="352" y="8" width="22" height="9" rx="2"/>
+      <rect x="418" y="8" width="22" height="9" rx="2"/>
+      <rect x="484" y="8" width="22" height="9" rx="2"/>
+      <rect x="550" y="8" width="22" height="9" rx="2"/>
+    </g>
+    <g stroke="#44cc00" stroke-width="3" opacity="0.7">
+      <path d="M0,50 L0,900"/>
+      <path d="M600,50 L600,900"/>
+    </g>
+  </g>
+
+  <text x="300" y="180" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="130" fill="#ffffff" filter="url(#greenGlow)">SHREK</text>
+  <text x="300" y="645" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="110" fill="#88dd44" filter="url(#greenGlow)">5</text>
+
+  <rect x="170" y="745" width="260" height="52" rx="6" fill="#001500" fill-opacity="0.85" stroke="#88dd44" stroke-width="2.5"/>
+  <text x="300" y="780" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="30" fill="#ffffff" style="letter-spacing:3px" filter="url(#greenGlow)">COMING SOON</text>
+
+  <g fill="#ffd700">
+    <polygon points="245,820 252,836 269,836 255,846 260,863 245,853 230,863 235,846 221,836 238,836"/>
+    <polygon points="300,820 307,836 324,836 310,846 315,863 300,853 285,863 290,846 276,836 293,836"/>
+    <polygon points="355,820 362,836 379,836 365,846 370,863 355,853 340,863 345,846 331,836 348,836"/>
+  </g>
+  <text x="408" y="847" font-family="Impact, Arial Black, sans-serif" font-weight="bold" font-size="16" fill="#ffffff" opacity="0.8">4.3/5</text>
+
+  <rect x="20" y="20" width="560" height="860" rx="8" fill="none" stroke="#88dd44" stroke-width="3" opacity="0.5"/>
+  <rect x="28" y="28" width="544" height="844" rx="5" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+</svg>
