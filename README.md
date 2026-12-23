@@ -107,21 +107,15 @@ npm install
 npm run dev
 ```
 
-### 5. Open the App
+### 5. Open the Live App
 
-Navigate to **http://localhost:5173** in your browser.
+Visit the deployed CineVerse website:
 
----
+**https://cineverse-on1l.onrender.com**
 
-## Demo Accounts
+For local development, open **http://localhost:5173** after starting the frontend development server.
 
-| Role | Email | Password |
-|------|-------|----------|
-| **Admin** | `admin@cinebook.com` | `password` |
-| **Theatre Manager** | `manager@cinebook.com` | `password` |
-| **User** | `ravi@example.com` | `password` |
 
----
 
 ## Project Structure
 
