@@ -1,3 +1,4 @@
+
 /** @type {import('tailwindcss').Config} */
 export default {
   content: ['./index.html', './src/**/*.{js,jsx}'],
@@ -5,17 +6,17 @@ export default {
     extend: {
       colors: {
         midnight: {
-          950: '#050810',
-          900: '#0a1020',
-          800: '#101a33',
-          700: '#182648',
-          600: '#223457',
+          950: '#100709',
+          900: '#1C0D12',
+          800: '#271017',
+          700: '#351018',
+          600: '#64232E',
         },
         cine: {
-          gold: '#e6c15c',
-          silver: '#c9d4e6',
-          red: '#e5484d',
-          violet: '#7b6cf6',
+          gold: '#C43B4D',
+          silver: '#E5DADD',
+          red: '#D94A5B',
+          violet: '#9B668A',
         },
       },
       fontFamily: {
@@ -24,15 +25,15 @@ export default {
         lux: ['"Playfair Display"', 'serif'],
       },
       boxShadow: {
-        glow: '0 0 40px -8px rgba(230, 193, 92, 0.45)',
-        'glow-soft': '0 0 24px -8px rgba(230, 193, 92, 0.25)',
-        'glow-violet': '0 0 40px -8px rgba(123, 108, 246, 0.45)',
+        glow: '0 0 40px -8px rgba(196, 59, 77, 0.45)',
+        'glow-soft': '0 0 24px -8px rgba(196, 59, 77, 0.25)',
+        'glow-violet': '0 0 40px -8px rgba(155, 102, 138, 0.35)',
         deep: '0 24px 60px -20px rgba(0, 0, 0, 0.8)',
-        'poster-glow': '0 30px 80px -24px rgba(230, 193, 92, 0.35)',
+        'poster-glow': '0 30px 80px -24px rgba(196, 59, 77, 0.35)',
       },
       backgroundImage: {
         'cinema-gradient':
-          'radial-gradient(1200px 500px at 50% -10%, rgba(34,52,87,0.55), transparent 60%), linear-gradient(160deg, #0a1020 0%, #050810 45%, #0d1428 100%)',
+          'radial-gradient(1200px 500px at 50% -10%, rgba(100,35,46,0.55), transparent 60%), linear-gradient(160deg, #1C0D12 0%, #100709 45%, #271017 100%)',
       },
       animation: {
         'spin-slow': 'spin 6s linear infinite',

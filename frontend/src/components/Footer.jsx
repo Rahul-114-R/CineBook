@@ -1,3 +1,4 @@
+
 import { Link } from 'react-router-dom';
 
 export default function Footer() {
@@ -14,7 +15,7 @@ export default function Footer() {
               </span>
               <span className="font-display text-lg font-bold">
                 <span className="text-white">Cine</span>
-                <span className="gold-text">Book</span>
+                <span className="gold-text">Verse</span>
               </span>
             </div>
             <p className="text-sm text-white/40">
@@ -52,7 +53,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 border-t border-white/5 pt-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-white/30">
-          <p>© {new Date().getFullYear()} CineBook. A DBMS college project.</p>
+          <p>© {new Date().getFullYear()} CineVerse. A DBMS college project.</p>
           <p>Made with ❤️ for cinema lovers</p>
         </div>
       </div>

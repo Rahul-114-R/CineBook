@@ -37,7 +37,7 @@ export default function Navbar() {
           </span>
           <span className="font-display text-lg font-bold tracking-widest">
             <span className="text-white">Cine</span>
-            <span className="gold-text">Book</span>
+            <span className="gold-text">verse</span>
           </span>
         </Link>
 

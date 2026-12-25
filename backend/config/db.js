@@ -1,8 +1,14 @@
+
 require('dotenv').config();
 const mysql = require('mysql2');
 
+const dbHost = process.env.DB_HOST || 'localhost';
+
+const isRemoteDatabaseHost =
+  !['localhost', '127.0.0.1', '::1'].includes(dbHost);
+
 const dbConfig = {
-  host: process.env.DB_HOST || 'localhost',
+  host: dbHost,
   port: Number(process.env.DB_PORT || 3306),
   user: process.env.DB_USER || 'root',
   password: process.env.DB_PASSWORD || '',
@@ -12,16 +18,12 @@ const dbConfig = {
   queueLimit: 0,
   dateStrings: true,
   multipleStatements: true,
-  ssl: process.env.DB_HOST && process.env.DB_HOST !== 'localhost'
-    ? {}
-    : undefined,
+  ssl: isRemoteDatabaseHost ? {} : undefined,
 };
 
-// Application database pool.
 const pool = mysql.createPool(dbConfig);
 const promisePool = pool.promise();
 
-// Connection used specifically by the MySQL session store.
 const sessionConnection = mysql.createPool({
   ...dbConfig,
   connectionLimit: 2,
